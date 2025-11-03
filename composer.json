@@ -3,7 +3,8 @@
     "description": "A kata to practice refactoring, tests and polymorphism",
     "license": "MIT",
     "require": {
-        "php": "^8.0"
+        "php": "^8.0",
+        "symfony/console": "^6.0"
     },
     "require-dev": {
         "approvals/approval-tests": "dev-Main",
